@@ -1,0 +1,12 @@
+# Executáveis
+*.exe
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Diretórios de compilação
+build/
+
+# Arquivos temporários
+*.stackdump
