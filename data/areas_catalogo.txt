@@ -1,0 +1,88 @@
+# Catalogo de areas de pesquisa do ConectaTCC
+# Cada linha representa uma area; o programa atribui o ID automaticamente.
+Cibersegurança
+Internet das Coisas (IoT)
+Redes 5G
+Inteligência Artificial
+Aprendizado Federado
+TinyML
+Redes de Computadores
+Redes 5G e Open RAN
+Comunicação Quântica
+Segurança de Redes
+IA Aplicada a Redes
+Realidade Virtual e Aumentada
+Visualização de Dados
+Computação Gráfica e Jogos
+UX/UI e Design de Interação
+Engenharia de Software
+Qualidade e Processos de Software
+Banco de Dados
+Gestão de TI
+Realidade Aumentada
+Visão Computacional
+Desenvolvimento de Software
+Telecomunicações
+Deep Learning
+IA Explicável
+Bioinformática
+Ciência de Dados
+IA Generativa
+LLMs e Agentes para Programação
+Trabalho Colaborativo
+Empreendedorismo e Startups
+Aprendizado Distribuído
+Cidades Inteligentes
+Computação em Nuvem e Névoa
+Redes sem Fio
+Sistemas Embarcados
+Eletrônica e Automação
+Realidade Aumentada e Virtual Educacional
+Programação de Baixo Nível
+Educação e Tecnologia
+Computação Afetiva
+Mineração de Dados
+Diversidade e Inclusão na Computação
+Computação Inteligente
+Software Livre e Código Aberto
+Smart Grids e Energia
+Otimização
+Inovação Tecnológica
+Energia e Eficiência Energética
+Inclusão Digital e Computação para a Sociedade
+Desenvolvimento de Sistemas
+Qualidade de Código
+Linguagens de Programação
+Aprendizado de Máquina
+Algoritmos e Teoria da Computação
+Computação Paralela e Distribuída
+Sistemas Computacionais e Desempenho
+Processamento de Imagens
+Eficiência Energética
+Sustentabilidade
+Acessibilidade Digital
+Séries Temporais e Previsão
+Computação Evolutiva
+Software Sustentável
+Computação de Alto Desempenho (HPC)
+Educação a Distância e EdTech
+Ambientes Virtuais de Aprendizagem
+Inovação e Criatividade
+Computação e Impacto Social
+Processamento de Linguagem Natural
+Reconhecimento e Síntese de Voz
+Geração e Sumarização de Textos
+Desenvolvimento Web
+Computação em Nuvem
+Gamificação
+Bioinformática e Saúde
+Robótica Educacional e Pensamento Computacional
+Otimização e Metaheurísticas
+Criptografia
+Arquitetura de Software
+Gestão de Processos e Projetos
+Qualidade e Testes de Software
+Testes de Software
+Bioinformática e Biologia Computacional
+Genômica
+Sistemas Elétricos

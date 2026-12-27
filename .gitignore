@@ -1,5 +1,9 @@
-# Executáveis
+
+# Executáveis e bibliotecas
 *.exe
+*.dll
+*.so
+*.a
 
 # Arquivos objeto
 *.o
@@ -7,6 +11,13 @@
 
 # Diretórios de compilação
 build/
+bin/
 
 # Arquivos temporários
 *.stackdump
+*.tmp
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

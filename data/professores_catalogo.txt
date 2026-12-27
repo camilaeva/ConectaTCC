@@ -1,0 +1,38 @@
+# Catalogo inicial de professores do ConectaTCC
+# Fonte: docentes_facomp_ufpa_lattes.xlsx, aba Docentes
+# ID nao armazenado aqui; sera atribuido automaticamente ao carregar.
+# Benedito de Jesus Pinheiro Ferreira excluido conforme decisao do projeto.
+André Figueira Riker
+Antonio Jorge Gomes Abelém
+Bianchi Serique Meiguins
+Carla Alessandra Lima Reis
+Carlos Gustavo Resque dos Santos
+Cassia Maria Carneiro Kahwage
+Claudomiro de Souza de Sales Junior
+Cleidson Ronald Botelho de Souza
+Denis Lima do Rosário
+Dionne Cavalcante Monteiro
+Fabiola Pantoja Oliveira Araújo
+Filipe de Oliveira Saraiva
+Flávia Pessoa Monteiro
+Gustavo Henrique Lima Pinto
+Jefferson Magalhães de Morais
+Josivaldo de Souza Araújo
+Josivan Rodrigues dos Reis
+Lídio Mauro Lima de Campos
+Luciano Arruda Terran
+Marcelle Pereira Mota
+Marcos Tulio Amaris González
+Marianne Kogut Eliasquevici
+Nelson Cruz Sampaio Neto
+Paula Christina Figueira Cardoso
+Raimundo Viegas Junior
+Regiane Silva Kawasaki Francês
+Reginaldo Cordeiro dos Santos Filho
+Renato Hidaka Torres
+Roberto Samarone dos Santos Araújo
+Rodrigo Quites Reis
+Sandro Ronaldo Bezerra Oliveira
+Victor Hugo Santiago Costa Pinto
+Vinicius Augusto Carvalho de Abreu
+Vitor dos Santos Batista

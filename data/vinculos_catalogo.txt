@@ -1,0 +1,175 @@
+# Catalogo de vinculos professor-area do ConectaTCC
+# Formato: nome do professor|nome da area
+# O programa busca os IDs nos cadastros e cria os vinculos.
+André Figueira Riker|Cibersegurança
+André Figueira Riker|Internet das Coisas (IoT)
+André Figueira Riker|Redes 5G
+André Figueira Riker|Inteligência Artificial
+André Figueira Riker|Aprendizado Federado
+André Figueira Riker|TinyML
+André Figueira Riker|Redes de Computadores
+Antonio Jorge Gomes Abelém|Redes de Computadores
+Antonio Jorge Gomes Abelém|Redes 5G e Open RAN
+Antonio Jorge Gomes Abelém|Comunicação Quântica
+Antonio Jorge Gomes Abelém|Segurança de Redes
+Antonio Jorge Gomes Abelém|IA Aplicada a Redes
+Bianchi Serique Meiguins|Realidade Virtual e Aumentada
+Bianchi Serique Meiguins|Visualização de Dados
+Bianchi Serique Meiguins|Computação Gráfica e Jogos
+Bianchi Serique Meiguins|UX/UI e Design de Interação
+Carla Alessandra Lima Reis|Engenharia de Software
+Carla Alessandra Lima Reis|Qualidade e Processos de Software
+Carla Alessandra Lima Reis|Banco de Dados
+Carla Alessandra Lima Reis|Gestão de TI
+Carlos Gustavo Resque dos Santos|Computação Gráfica e Jogos
+Carlos Gustavo Resque dos Santos|Realidade Aumentada
+Carlos Gustavo Resque dos Santos|Visualização de Dados
+Carlos Gustavo Resque dos Santos|Visão Computacional
+Cassia Maria Carneiro Kahwage|Redes de Computadores
+Cassia Maria Carneiro Kahwage|Cibersegurança
+Cassia Maria Carneiro Kahwage|Desenvolvimento de Software
+Cassia Maria Carneiro Kahwage|Telecomunicações
+Claudomiro de Souza de Sales Junior|Inteligência Artificial
+Claudomiro de Souza de Sales Junior|Deep Learning
+Claudomiro de Souza de Sales Junior|IA Explicável
+Claudomiro de Souza de Sales Junior|Cibersegurança
+Claudomiro de Souza de Sales Junior|Bioinformática
+Claudomiro de Souza de Sales Junior|Ciência de Dados
+Cleidson Ronald Botelho de Souza|Engenharia de Software
+Cleidson Ronald Botelho de Souza|IA Generativa
+Cleidson Ronald Botelho de Souza|LLMs e Agentes para Programação
+Cleidson Ronald Botelho de Souza|Trabalho Colaborativo
+Cleidson Ronald Botelho de Souza|Empreendedorismo e Startups
+Cleidson Ronald Botelho de Souza|UX/UI e Design de Interação
+Denis Lima do Rosário|Inteligência Artificial
+Denis Lima do Rosário|Aprendizado Distribuído
+Denis Lima do Rosário|Cidades Inteligentes
+Denis Lima do Rosário|Internet das Coisas (IoT)
+Denis Lima do Rosário|Computação em Nuvem e Névoa
+Denis Lima do Rosário|Redes sem Fio
+Denis Lima do Rosário|Redes 5G
+Dionne Cavalcante Monteiro|Internet das Coisas (IoT)
+Dionne Cavalcante Monteiro|Sistemas Embarcados
+Dionne Cavalcante Monteiro|Eletrônica e Automação
+Dionne Cavalcante Monteiro|Realidade Aumentada e Virtual Educacional
+Dionne Cavalcante Monteiro|Programação de Baixo Nível
+Fabiola Pantoja Oliveira Araújo|Educação e Tecnologia
+Fabiola Pantoja Oliveira Araújo|Computação Afetiva
+Fabiola Pantoja Oliveira Araújo|Ciência de Dados
+Fabiola Pantoja Oliveira Araújo|Mineração de Dados
+Fabiola Pantoja Oliveira Araújo|Banco de Dados
+Fabiola Pantoja Oliveira Araújo|Diversidade e Inclusão na Computação
+Filipe de Oliveira Saraiva|Inteligência Artificial
+Filipe de Oliveira Saraiva|Computação Inteligente
+Filipe de Oliveira Saraiva|Software Livre e Código Aberto
+Filipe de Oliveira Saraiva|Smart Grids e Energia
+Filipe de Oliveira Saraiva|Otimização
+Filipe de Oliveira Saraiva|Inovação Tecnológica
+Flávia Pessoa Monteiro|Inteligência Artificial
+Flávia Pessoa Monteiro|Ciência de Dados
+Flávia Pessoa Monteiro|Energia e Eficiência Energética
+Flávia Pessoa Monteiro|Inclusão Digital e Computação para a Sociedade
+Flávia Pessoa Monteiro|Desenvolvimento de Sistemas
+Gustavo Henrique Lima Pinto|Engenharia de Software
+Gustavo Henrique Lima Pinto|Qualidade de Código
+Gustavo Henrique Lima Pinto|LLMs e Agentes para Programação
+Gustavo Henrique Lima Pinto|Linguagens de Programação
+Jefferson Magalhães de Morais|Inteligência Artificial
+Jefferson Magalhães de Morais|Aprendizado de Máquina
+Jefferson Magalhães de Morais|Ciência de Dados
+Jefferson Magalhães de Morais|Mineração de Dados
+Jefferson Magalhães de Morais|Linguagens de Programação
+Jefferson Magalhães de Morais|Algoritmos e Teoria da Computação
+Josivaldo de Souza Araújo|Computação Paralela e Distribuída
+Josivaldo de Souza Araújo|Educação e Tecnologia
+Josivaldo de Souza Araújo|Sistemas Computacionais e Desempenho
+Josivaldo de Souza Araújo|Redes de Computadores
+Josivaldo de Souza Araújo|Telecomunicações
+Josivan Rodrigues dos Reis|Inteligência Artificial
+Josivan Rodrigues dos Reis|Visão Computacional
+Josivan Rodrigues dos Reis|Processamento de Imagens
+Josivan Rodrigues dos Reis|Eficiência Energética
+Josivan Rodrigues dos Reis|Sustentabilidade
+Josivan Rodrigues dos Reis|Educação e Tecnologia
+Josivan Rodrigues dos Reis|Acessibilidade Digital
+Lídio Mauro Lima de Campos|Inteligência Artificial
+Lídio Mauro Lima de Campos|Aprendizado de Máquina
+Lídio Mauro Lima de Campos|Deep Learning
+Lídio Mauro Lima de Campos|Séries Temporais e Previsão
+Lídio Mauro Lima de Campos|Computação Evolutiva
+Luciano Arruda Terran|UX/UI e Design de Interação
+Luciano Arruda Terran|Acessibilidade Digital
+Luciano Arruda Terran|Engenharia de Software
+Luciano Arruda Terran|Inteligência Artificial
+Luciano Arruda Terran|Software Sustentável
+Marcelle Pereira Mota|UX/UI e Design de Interação
+Marcelle Pereira Mota|Educação e Tecnologia
+Marcelle Pereira Mota|Diversidade e Inclusão na Computação
+Marcos Tulio Amaris González|Computação de Alto Desempenho (HPC)
+Marcos Tulio Amaris González|Computação Paralela e Distribuída
+Marcos Tulio Amaris González|Sistemas Computacionais e Desempenho
+Marianne Kogut Eliasquevici|Educação a Distância e EdTech
+Marianne Kogut Eliasquevici|Ambientes Virtuais de Aprendizagem
+Marianne Kogut Eliasquevici|Inovação e Criatividade
+Marianne Kogut Eliasquevici|Computação e Impacto Social
+Nelson Cruz Sampaio Neto|Processamento de Linguagem Natural
+Nelson Cruz Sampaio Neto|Reconhecimento e Síntese de Voz
+Nelson Cruz Sampaio Neto|UX/UI e Design de Interação
+Nelson Cruz Sampaio Neto|Inteligência Artificial
+Paula Christina Figueira Cardoso|Processamento de Linguagem Natural
+Paula Christina Figueira Cardoso|Geração e Sumarização de Textos
+Paula Christina Figueira Cardoso|Educação e Tecnologia
+Paula Christina Figueira Cardoso|UX/UI e Design de Interação
+Raimundo Viegas Junior|Redes de Computadores
+Raimundo Viegas Junior|Redes sem Fio
+Raimundo Viegas Junior|Desenvolvimento Web
+Raimundo Viegas Junior|Computação em Nuvem
+Raimundo Viegas Junior|Software Livre e Código Aberto
+Raimundo Viegas Junior|Gamificação
+Raimundo Viegas Junior|Educação e Tecnologia
+Regiane Silva Kawasaki Francês|Bioinformática e Saúde
+Regiane Silva Kawasaki Francês|Ciência de Dados
+Regiane Silva Kawasaki Francês|Inteligência Artificial
+Regiane Silva Kawasaki Francês|Computação de Alto Desempenho (HPC)
+Regiane Silva Kawasaki Francês|Educação e Tecnologia
+Regiane Silva Kawasaki Francês|Robótica Educacional e Pensamento Computacional
+Regiane Silva Kawasaki Francês|Diversidade e Inclusão na Computação
+Reginaldo Cordeiro dos Santos Filho|Inteligência Artificial
+Reginaldo Cordeiro dos Santos Filho|Aprendizado de Máquina
+Reginaldo Cordeiro dos Santos Filho|LLMs e Agentes para Programação
+Reginaldo Cordeiro dos Santos Filho|IA Generativa
+Reginaldo Cordeiro dos Santos Filho|Otimização e Metaheurísticas
+Reginaldo Cordeiro dos Santos Filho|Ciência de Dados
+Reginaldo Cordeiro dos Santos Filho|Mineração de Dados
+Renato Hidaka Torres|Cibersegurança
+Renato Hidaka Torres|Ciência de Dados
+Renato Hidaka Torres|Inovação Tecnológica
+Renato Hidaka Torres|Linguagens de Programação
+Roberto Samarone dos Santos Araújo|Cibersegurança
+Roberto Samarone dos Santos Araújo|Criptografia
+Rodrigo Quites Reis|Engenharia de Software
+Rodrigo Quites Reis|Arquitetura de Software
+Rodrigo Quites Reis|Empreendedorismo e Startups
+Rodrigo Quites Reis|Inovação Tecnológica
+Rodrigo Quites Reis|Gestão de Processos e Projetos
+Sandro Ronaldo Bezerra Oliveira|Qualidade e Testes de Software
+Sandro Ronaldo Bezerra Oliveira|Gestão de Processos e Projetos
+Sandro Ronaldo Bezerra Oliveira|Engenharia de Software
+Sandro Ronaldo Bezerra Oliveira|Gamificação
+Sandro Ronaldo Bezerra Oliveira|Educação e Tecnologia
+Victor Hugo Santiago Costa Pinto|Engenharia de Software
+Victor Hugo Santiago Costa Pinto|Testes de Software
+Victor Hugo Santiago Costa Pinto|IA Generativa
+Victor Hugo Santiago Costa Pinto|LLMs e Agentes para Programação
+Victor Hugo Santiago Costa Pinto|Inovação Tecnológica
+Vinicius Augusto Carvalho de Abreu|Bioinformática e Biologia Computacional
+Vinicius Augusto Carvalho de Abreu|Ciência de Dados
+Vinicius Augusto Carvalho de Abreu|Visualização de Dados
+Vinicius Augusto Carvalho de Abreu|Genômica
+Vinicius Augusto Carvalho de Abreu|Empreendedorismo e Startups
+Vitor dos Santos Batista|Inteligência Artificial
+Vitor dos Santos Batista|Aprendizado de Máquina
+Vitor dos Santos Batista|Processamento de Imagens
+Vitor dos Santos Batista|Computação Evolutiva
+Vitor dos Santos Batista|Energia e Eficiência Energética
+Vitor dos Santos Batista|Sistemas Elétricos
