@@ -226,9 +226,7 @@ Os resultados podem variar se os arquivos de dados forem modificados.
 - O sistema não realiza atribuição oficial de orientadores.
 - O executável é gerado localmente durante a compilação.
 
-## 12. Equipe
 
-Projeto desenvolvido por Camila Evangelista, Erick Rodrigues e Vanessa dos Santos para a disciplina Estrutura de Dados II.
 
-Orientação: Professor Lidio Campos
+Projeto desenvolvido por Camila Evangelista.
 
