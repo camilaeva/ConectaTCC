@@ -95,8 +95,5 @@ Em geral não são necessárias bibliotecas adicionais. Se faltar alguma DLL, re
 - O sistema é uma ferramenta de apoio e não realiza atribuição oficial de orientadores.
 - Os números de áreas, professores e vínculos dependem dos catálogos (atualmente 86 áreas, 34 professores e 172 vínculos).
 
-## 7. Equipe
 
-Projeto desenvolvido por Camila Evangelista, Erick Rodrigues e Vanessa dos Santos para a disciplina Estrutura de Dados II.
-
-Orientação: Professor Lidio Campos
+Projeto desenvolvido por Camila Evangelista.
