@@ -1,105 +1,105 @@
 # ConectaTCC
 
-**Sistema de recomendação de possíveis orientadores de Trabalho de Conclusão de Curso (TCC) da FACOMP/UFPA.**
+**Academic Advisor Recommendation System for the School of Computing at the Federal University of Pará (FACOMP/UFPA).**
 
-O ConectaTCC é uma aplicação desenvolvida em linguagem C que auxilia estudantes na identificação de possíveis orientadores, considerando a compatibilidade entre seus interesses acadêmicos e as áreas de pesquisa dos professores.
+ConectaTCC is a software application developed in C to help undergraduate students identify potential advisors based on the compatibility between their academic interests and professors' research areas.
 
-Desenvolvido para a disciplina **Estrutura de Dados II**, o projeto aplica estruturas de dados e algoritmos de busca e recomendação em um problema do contexto acadêmico.
+Developed as part of the **Data Structures II** course, the project applies data structures and search and recommendation algorithms to an academic context.
 
-O sistema possui duas versões: uma aplicação de terminal e uma interface gráfica nativa para Windows. Ambas utilizam o mesmo motor de recomendação.
-
----
-
-## Demonstração
-
-### Interface gráfica
-
-A versão gráfica permite selecionar áreas de interesse, consultar professores recomendados e visualizar o percentual de compatibilidade de cada resultado.
-
-![Interface gráfica do ConectaTCC](docs/conectatcc-interface.png)
+The system provides two versions: a command-line application and a native Windows graphical interface. Both versions share the same recommendation engine.
 
 ---
 
-## Funcionalidades
+## Demonstration
 
-- Consulta ao catálogo de áreas de pesquisa.
-- Seleção de até quatro interesses acadêmicos.
-- Impedimento de seleção duplicada de áreas.
-- Identificação de professores com áreas de pesquisa em comum.
-- Cálculo do percentual de compatibilidade.
-- Classificação dos professores por compatibilidade.
-- Exibição das áreas compartilhadas entre aluno e professor.
+### Graphical Interface
 
-O sistema apresenta recomendações como apoio à escolha de possíveis orientadores. **Não realiza atribuição oficial de orientação de TCC.**
+The graphical version allows students to select academic interests, explore recommended professors, and visualize the compatibility percentage for each recommendation.
 
-## Versões disponíveis
-
-### 1. Versão de terminal
-
-Aplicação executada pelo terminal, com interação textual.
-
-Documentação: [ReadMeConectaTCC.txt](ReadMeConectaTCC.txt)
-
-### 2. Versão gráfica
-
-Aplicação com interface nativa do Windows, desenvolvida utilizando a Win32 API.
-
-Documentação: [ReadMeConectaTCC_GUI.txt](ReadMeConectaTCC_GUI.txt)
-
-As duas versões compartilham os módulos responsáveis pelo processamento dos dados e pela lógica de recomendação.
+![ConectaTCC graphical interface](docs/conectatcc-interface.png)
 
 ---
 
-## Estruturas de dados e conceitos aplicados
+## Features
 
-O projeto utiliza estruturas de dados implementadas em C:
+- Browse the academic research areas catalog.
+- Select up to four academic interests.
+- Prevent duplicate interest selections.
+- Identify professors with matching research areas.
+- Calculate compatibility percentages.
+- Rank professors by compatibility.
+- Display the research areas shared between students' interests and professors' expertise.
 
-- **Tabelas hash:** organização e busca de professores e áreas.
-- **Listas simplesmente encadeadas:** armazenamento e gerenciamento de interesses e vínculos entre professores e áreas.
-- **Lista de recomendações:** organização dos resultados apresentados ao estudante.
-- **Algoritmos de busca e ordenação:** identificação e classificação de professores compatíveis.
+ConectaTCC is designed as a decision-support tool for exploring potential academic advisors. **It does not officially assign thesis advisors.**
 
-### Cálculo de compatibilidade
+## Available Versions
 
-O percentual de compatibilidade é calculado pela seguinte fórmula:
+### 1. Command-Line Version
+
+A text-based application executed through the terminal.
+
+Documentation: [ReadMeConectaTCC.txt](ReadMeConectaTCC.txt)
+
+### 2. Graphical Version
+
+A native Windows desktop application developed using the Win32 API.
+
+Documentation: [ReadMeConectaTCC_GUI.txt](ReadMeConectaTCC_GUI.txt)
+
+Both versions share the same modules responsible for data processing and recommendation logic.
+
+---
+
+## Data Structures and Concepts
+
+The project implements the following data structures in C:
+
+- **Hash tables:** organize and retrieve professors and research areas.
+- **Singly linked lists:** manage academic interests and professor-to-research-area associations.
+- **Recommendation linked list:** stores and organizes recommendation results.
+- **Search and sorting algorithms:** identify and rank professors according to compatibility.
+
+### Compatibility Calculation
+
+The compatibility percentage is calculated using the following formula:
 
 \[
-\text{Compatibilidade} =
-\frac{\text{Áreas em comum}}{\text{Interesses selecionados}}
+\text{Compatibility} =
+\frac{\text{Matching Research Areas}}{\text{Selected Interests}}
 \times 100
 \]
 
-Somente professores com compatibilidade superior a zero são apresentados nas recomendações.
+Only professors with a compatibility score greater than zero are included in the recommendations.
 
 ---
 
-## Dados utilizados
+## Data Catalogs
 
-Os catálogos são armazenados em arquivos de texto na pasta `data`.
+The application uses locally stored text files in the `data` directory.
 
-Atualmente, o projeto utiliza:
+The current catalogs contain:
 
-| Informação | Quantidade |
+| Data | Records |
 |---|---:|
-| Áreas de pesquisa | 86 |
-| Professores | 34 |
-| Vínculos entre professores e áreas | 172 |
+| Research areas | 86 |
+| Professors | 34 |
+| Professor-to-area associations | 172 |
 
-Os dados são carregados localmente durante a execução. O sistema não utiliza banco de dados externo, autenticação ou cadastro de usuários.
+Catalog data is loaded locally when the application starts. The system does not require an external database, user authentication, or user registration.
 
 ---
 
-## Tecnologias e ferramentas
+## Technologies and Tools
 
-- Linguagem C
+- C
 - GCC
-- Win32 API (interface gráfica)
+- Windows API (Win32)
 - Makefile
-- Git e GitHub
+- Git and GitHub
 
 ---
 
-## Organização do projeto
+## Project Structure
 
 ```text
 ConectaTCC/
@@ -121,47 +121,43 @@ ConectaTCC/
 
 ---
 
-## Requisitos
+## Requirements
 
-- Windows
-- GCC (MSYS2 UCRT64)
+- Windows operating system
+- GCC compiler (MSYS2 UCRT64)
 - Make
-- Pasta completa do projeto, incluindo os catálogos de dados.
+- Complete project directory, including the data catalogs
 
-## Compilação e execução
+## Compilation and Execution
 
-O projeto disponibiliza um `Makefile` para facilitar a compilação.
+The project includes a `Makefile` to simplify compilation.
 
-Na pasta principal do projeto, utilize:
+From the project's root directory, run:
 
 ```powershell
 C:/msys64/usr/bin/make.exe
 ```
 
-Para remover os executáveis gerados:
+To remove previously generated executables, run:
 
 ```powershell
 C:/msys64/usr/bin/make.exe clean
 ```
 
-Para obter instruções específicas de compilação e execução de cada versão, consulte os respectivos manuais:
+For detailed compilation and execution instructions for each version, refer to the corresponding documentation:
 
-- [Manual da versão de terminal](ReadMeConectaTCC.txt)
-- [Manual da versão gráfica](ReadMeConectaTCC_GUI.txt)
-
----
-
-## Dados Acadêmicos
-
-Projeto desenvolvido por:
-
-- Camila Evangelista
-
-**Disciplina:** Estrutura de Dados II  
-**Instituição:** Faculdade de Computação — Universidade Federal do Pará (FACOMP/UFPA)  
-**Professor orientador:** Lidio Campos
+- [Command-Line Version Manual](ReadMeConectaTCC.txt)
+- [Graphical Version Manual](ReadMeConectaTCC_GUI.txt)
 
 ---
 
-*Projeto acadêmico desenvolvido com o objetivo de aplicar conceitos de estruturas de dados na construção de uma solução computacional para o contexto universitário.*
+## Author
+
+**Camila Evangelista**
+
+Developed as an academic project for the **Data Structures II** course at the **School of Computing, Federal University of Pará (FACOMP/UFPA)**.
+
+---
+
+*An academic software project exploring the application of data structures and recommendation algorithms to support undergraduate thesis advisor discovery.*
 
